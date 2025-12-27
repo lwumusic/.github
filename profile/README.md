@@ -7,7 +7,7 @@ I write, perform, and produce my own music. Surprise!
 ## Listen
 - main site: [lwumusic.com](https://lwumusic.com)
 - youtube: [@lwu877](https://youtube.com/@lwu877)
-- [my link in bio](https://bio.lexwu.com)
+- [my link in bio](https://bio.lwumusic.com)
 
 ## featured music
 
